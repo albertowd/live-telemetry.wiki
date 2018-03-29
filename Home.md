@@ -9,5 +9,9 @@ Live Telemetry is really easy to install, update and use. It has just the regula
 ## Install
 Extract the content of the LiveTelemetry-#releaseNumber.7z on the main Assetto Corsa folder (usually C:/Program Files (x86)/Steam/steamapps/common/assettocorsa).
 
+### In Game
+After extracting the app into the main folder, it has to be enabled on the game main <code>menu -> general -> UI Modules</code> just checking the Live Telemetry entry on the list.
+While in a game session (practice, hot lap, race, etc..) the app windows will show up in the hided side menu, passing the mouse over the left edge to show it. The app has five windows: FL, FR, RL, RR, Engine.
+
 ## Update
-It's recomended to delete the old folder as extracting over will not delete old discontinued files from the plugin.
+It's recomended to delete the old folder as extracting over will not delete old discontinued files from the plugin. Updating don't require any changes in the game main or in session menu.
